@@ -1,0 +1,21 @@
+{
+  "hello": "hello",
+  "selectLanguage": "Select Language en",
+  "version": "Version",
+  "welcomeBack": "Welcome Back",
+  "loginHeadline": "Please enter your email and Password",
+  "email": "Email",
+  "password": "Password",
+  "login": "Login",
+  "firstName": "First Name",
+  "lastName": "Last Name",
+  "mobile": "Mobile",
+  "address": "Address",
+  "createNewAccount": "Create New Account",
+  "signupHeadline": "Please enter your details for new account",
+  "signUp": "Sign up",
+  "signIn": "Sign In",
+  "gender": "Gender",
+  "enterOtpCode": "Enter OTP Code",
+  "verifyHeadline": "A 4 Digit OTP Code has been sent"
+}

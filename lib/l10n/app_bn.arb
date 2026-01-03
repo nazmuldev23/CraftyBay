@@ -1,0 +1,21 @@
+{
+  "hello": "হ্যালো",
+  "selectLanguage": "Select Language bn",
+  "version": "ভার্সন",
+  "welcomeBack": "আবার স্বাগতম",
+  "loginHeadline": "আপনার ইমেইল এবং পাসওয়ার্ড লিখুন",
+  "email": "ইমেইল",
+  "password": "পাসওয়ার্ড",
+  "login": "লগইন",
+  "firstName": "নাম",
+  "lastName": "পদবি",
+  "mobile": "মোবাইল",
+  "address": "ঠিকানা",
+  "createNewAccount": "নতুন অ্যাকাউন্ট তৈরি করুন",
+  "signupHeadline": "আপনার বিবরণ দিয়ে আমাদের সাথে শুরু করুন",
+  "signUp": "সাইন আপ",
+  "signIn": "সাইন ইন",
+  "gender": "লিঙ্গ",
+  "enterOtpCode": "ওটিপি কোড লিখুন",
+  "verifyHeadline": "একটি ৪ সংখ্যার OTP কোড পাঠানো হয়েছে"
+}
