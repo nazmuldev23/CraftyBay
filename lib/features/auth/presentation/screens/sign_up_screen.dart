@@ -1,7 +1,7 @@
 import 'package:e_commerce0/app/app_colors.dart';
 import 'package:e_commerce0/app/extensions/localization_extension.dart';
+import 'package:e_commerce0/features/auth/presentation/screens/verify_otp_screen.dart';
 import 'package:e_commerce0/features/auth/presentation/widget/app_logo.dart';
-import 'package:e_commerce0/features/auth/presentation/widget/signUp_Button.dart';
 import 'package:e_commerce0/features/auth/presentation/widget/sign_in_Button.dart';
 import 'package:flutter/material.dart';
 
@@ -87,7 +87,10 @@ class _SignUpScreenState extends State<SignUpScreen> {
                   decoration: InputDecoration(hintText: context.localization.address),
                 ),//Address
                 const SizedBox(height: 16),
-                SignupButton(),
+                FilledButton(
+                    onPressed: _onTapSignUpButton,
+                    child: Text('Sign Up'),
+                ),
                 const SizedBox(height: 10,),
                 TextButton(onPressed: _oneTapSignInButton,
                     child: Text(context.localization.signIn,
@@ -104,6 +107,11 @@ class _SignUpScreenState extends State<SignUpScreen> {
         ),
       ),
     );
+  }
+
+
+  void _onTapSignUpButton(){
+    Navigator.pushNamed(context, VerifyOtpScreen.name);
   }
 
 

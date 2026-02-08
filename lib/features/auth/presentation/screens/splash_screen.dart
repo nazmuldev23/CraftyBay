@@ -1,6 +1,7 @@
 import 'package:e_commerce0/app/extensions/localization_extension.dart';
 import 'package:e_commerce0/app/utils/app_version_service.dart';
 import 'package:e_commerce0/features/auth/presentation/screens/sign_in_screen.dart';
+import 'package:e_commerce0/features/shared/presentation/screens/bottom_nav_holder_screen.dart';
 import 'package:flutter/material.dart';
 
 import '../widget/app_logo.dart';
@@ -23,7 +24,7 @@ class _SplashScreenState extends State<SplashScreen> {
 
   Future<void> _moveToNextScreen() async{
     await Future.delayed(Duration(seconds: 5));
-    Navigator.pushReplacementNamed(context, SignInScreen.name);
+    Navigator.pushReplacementNamed(context, BottomNavHolderScreen.name);//SignInScreen
   }
 
   @override

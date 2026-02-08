@@ -1,6 +1,7 @@
 import 'package:e_commerce0/app/app_theme.dart';
 import 'package:e_commerce0/app/conntrollers/language_controller.dart';
-import 'package:e_commerce0/features/auth/presentation/screens/sign_in_screen.dart';
+import 'package:e_commerce0/app/controller_binder.dart';
+import 'package:e_commerce0/app/routes.dart';
 import 'package:e_commerce0/features/auth/presentation/screens/splash_screen.dart';
 import 'package:e_commerce0/l10n/app_localizations.dart';
 import 'package:firebase_analytics/firebase_analytics.dart';
@@ -8,7 +9,6 @@ import 'package:flutter/material.dart';
 import 'package:flutter_localizations/flutter_localizations.dart';
 import 'package:get/get.dart';
 
-import '../features/auth/presentation/screens/sign_up_screen.dart';
 
 class CraftyBay extends StatefulWidget {
   const CraftyBay({super.key});
@@ -31,7 +31,7 @@ class _CraftyBayState extends State<CraftyBay> {
     return GetBuilder(
       init: CraftyBay.languageController,
       builder: (languageController) {
-        return MaterialApp(
+        return GetMaterialApp(
           localizationsDelegates: [
             AppLocalizations.delegate,
             GlobalMaterialLocalizations.delegate,
@@ -46,19 +46,8 @@ class _CraftyBayState extends State<CraftyBay> {
           themeMode: ThemeMode.light,//dark or light
           home: SplashScreen(),
           initialRoute: SplashScreen.name,
-          onGenerateRoute: (settings) {
-            late Widget screen;
-
-            if (settings.name == SplashScreen.name) {
-              screen = SplashScreen();
-            } else if (settings.name == SignInScreen.name){
-              screen = SignInScreen();
-            } else if (settings.name == SignUpScreen.name){
-              screen = SignUpScreen();
-            }
-
-            return MaterialPageRoute(builder: (ctx) => screen);
-          },
+          onGenerateRoute: onGenerateRoute,
+          initialBinding: ControllerBinding(),
           );
       }
     );
