@@ -17,5 +17,10 @@
   "signIn": "সাইন ইন",
   "gender": "লিঙ্গ",
   "enterOtpCode": "ওটিপি কোড লিখুন",
-  "verifyHeadline": "একটি ৪ সংখ্যার OTP কোড পাঠানো হয়েছে"
+  "verifyHeadline": "একটি ৪ সংখ্যার OTP কোড পাঠানো হয়েছে",
+  "search": "অনুসন্ধান",
+  "home": "হোম",
+  "categories": "ক্যাটাগরি",
+  "cart": "তালিকা",
+  "wishlist": "পছন্দের তালিকা"
 }

@@ -11,4 +11,11 @@ class MainNavController extends GetxController {
     _selectedIndex = index;
     update();
   }
+
+  void moveToCategory() {
+    changeIndex(1);
+  }
+  void backToHome() {
+    changeIndex(0);
+  }
 }

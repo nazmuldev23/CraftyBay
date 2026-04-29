@@ -13,8 +13,24 @@ class AppTheme {
             titleLarge: TextStyle(
               fontSize: 28,
               fontWeight: FontWeight.bold,
+            ),
+            titleMedium: TextStyle(
+              fontSize: 22,
+              fontWeight: FontWeight.bold
+            ),
+            titleSmall: TextStyle(
+              fontSize: 14,
+              color: AppColors.themeColor
             )
-          )
+          ),
+          appBarTheme: AppBarTheme(
+          titleTextStyle: TextStyle(
+            fontSize: 18,
+            fontWeight: FontWeight.w600,
+            color: Colors.black
+          ),
+        ),
+
       );
 
   static ThemeData get darkThemeData =>
@@ -23,6 +39,7 @@ class AppTheme {
         brightness: Brightness.dark,
         filledButtonTheme: _filledButtonThemeData,
         inputDecorationTheme: _inputDecorationTheme,
+
       );
 
   static FilledButtonThemeData get _filledButtonThemeData =>

@@ -64,4 +64,19 @@ class AppLocalizationsBn extends AppLocalizations {
 
   @override
   String get verifyHeadline => 'একটি ৪ সংখ্যার OTP কোড পাঠানো হয়েছে';
+
+  @override
+  String get search => 'অনুসন্ধান';
+
+  @override
+  String get home => 'হোম';
+
+  @override
+  String get categories => 'ক্যাটাগরি';
+
+  @override
+  String get cart => 'তালিকা';
+
+  @override
+  String get wishlist => 'পছন্দের তালিকা';
 }

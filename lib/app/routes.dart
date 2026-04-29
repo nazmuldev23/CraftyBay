@@ -1,3 +1,5 @@
+import 'package:e_commerce0/features/products/presentation/screens/product_details_screen.dart';
+import 'package:e_commerce0/features/products/presentation/screens/product_list_screen.dart';
 import 'package:e_commerce0/features/shared/presentation/screens/bottom_nav_holder_screen.dart';
 import 'package:flutter/material.dart';
 
@@ -18,9 +20,13 @@ MaterialPageRoute onGenerateRoute(
             } else if (settings.name == SignUpScreen.name){
               screen = SignUpScreen();
             } else if (settings.name == VerifyOtpScreen.name){
-              screen = VerifyOtpScreen();
+              final String email = settings.arguments as String ;
+              screen = VerifyOtpScreen(email: email);
             } else if (settings.name == BottomNavHolderScreen.name){
               screen = BottomNavHolderScreen();
+            } else if (settings.name == ProductListScreen.name){
+              final String category = settings.arguments as String ;
+              screen = ProductListScreen(categoryName: category);
             }
 
             return MaterialPageRoute(builder: (ctx) => screen);

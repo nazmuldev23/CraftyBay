@@ -64,4 +64,19 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get verifyHeadline => 'A 4 Digit OTP Code has been sent';
+
+  @override
+  String get search => 'Search';
+
+  @override
+  String get home => 'Home';
+
+  @override
+  String get categories => 'Categories';
+
+  @override
+  String get cart => 'Cart';
+
+  @override
+  String get wishlist => 'Wishlist';
 }

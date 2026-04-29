@@ -17,5 +17,10 @@
   "signIn": "Sign In",
   "gender": "Gender",
   "enterOtpCode": "Enter OTP Code",
-  "verifyHeadline": "A 4 Digit OTP Code has been sent"
+  "verifyHeadline": "A 4 Digit OTP Code has been sent",
+  "search": "Search",
+  "home": "Home",
+  "categories": "Categories",
+  "cart": "Cart",
+  "wishlist": "Wishlist"
 }
