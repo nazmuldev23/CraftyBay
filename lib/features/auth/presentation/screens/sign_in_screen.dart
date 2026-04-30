@@ -78,7 +78,7 @@ class _SignInScreenState extends State<SignInScreen> {
                     controller: _passwordTEController,
                     decoration: InputDecoration(hintText: context.localization.password),
                     validator: (String? value) {
-                      if ((value?.length ?? 0) <= 6) {
+                      if ((value?.length ?? 0) <= 5) {
                         return 'Enter a valid 6 digit password';
                       }
                       return null;
@@ -92,7 +92,7 @@ class _SignInScreenState extends State<SignInScreen> {
                           replacement: CenteredCircularProgress(),
                           child: FilledButton(
                             onPressed: _onTapSignInButton,
-                            child: Text('Log in'),
+                            child: Text('Sign in'),
                           ),
                         );
                       },
@@ -122,18 +122,19 @@ class _SignInScreenState extends State<SignInScreen> {
       _signIn();
     }
   }
-
   Future<void> _signIn() async {
     SignInRequestModel model = SignInRequestModel(
         email: _emailTEController.text.trim(),
-        password: _passwordTEController.text);
+        password: _passwordTEController.text.trim(),
+    );
     bool isSuccess = await _signInController.signIn(model);
     if (isSuccess) {
       await Get.find<AuthController>().saveUserData(
           _signInController.userModel!, _signInController.accessToken!);
-      Navigator.pushNamedAndRemoveUntil(context, BottomNavHolderScreen.name, (predicate) => false);
+      Navigator.pushNamedAndRemoveUntil(
+          context, BottomNavHolderScreen.name, (predicate) => false);
     } else {
-      showSnackBarMessage(context, _signInController.errorMessage!);
+      showSnackBarMessage(context, _signInController.errorMessage??'Login failed! try again ');
     }
   }
 
@@ -147,4 +148,3 @@ class _SignInScreenState extends State<SignInScreen> {
   }
 }
 
-//16:58

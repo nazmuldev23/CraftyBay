@@ -129,7 +129,7 @@ class _SignUpScreenState extends State<SignUpScreen> {
                       hintText: context.localization.password,
                     ),
                     validator: (String? value) {
-                      if ((value?.length ?? 0) <= 6) {
+                      if ((value?.length ?? 0) <= 5) {
                         return 'Enter a valid 6 digit password';
                       }
                       return null;
